@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>الرئيسية | متجر الإلكترونيات</title>
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="libs/all.min.css">
+    <link rel="stylesheet" href="libs/bootstrap.rtl.min.css">
+</head>
+<body>
+    <header class="bg-dark text-white p-4 mb-3">
+        <div class="container d-flex flex-column flex-md-row align-items-center justify-content-between">
+     <h1 class="mb-0">متجر الإلكترونيات</h1>
+      <nav>
+                <ul class="nav">
+      <li class="nav-item"><a class="nav-link text-white active" href="index.html">الرئيسية</a></li>
+    <li class="nav-item"><a class="nav-link text-white" href="html/about.html">عن المتجر</a></li>      <li class="nav-item"><a class="nav-link text-white" href="products.html">المنتجات</a></li>
+       <li class="nav-item"><a class="nav-link text-white" href="html/offers.html">العروض</a></li>
+     <li class="nav-item"><a class="nav-link text-white" href="html/contact.html">تواصل معنا</a></li>
+      <li class="nav-item"><a class="nav-link text-white" href="html/login.html">تسجيل الدخول</a></li>
+          </ul>
+   </nav>
+     </div>
+    </header>
+    <main class="container">
+    
+    <div id="productSlider" class="carousel slide mb-5" data-bs-ride="carousel">
+        <div class="carousel-indicators">
+    <button type="button" data-bs-target="#productSlider" data-bs-slide-to="0" class="active" aria-current="true" aria-label="شاحن"></button>
+  <button type="button" data-bs-target="#productSlider" data-bs-slide-to="1" aria-label="إطار"></button>
+ <button type="button" data-bs-target="#productSlider" data-bs-slide-to="2" aria-label="لابتوب"></button>
+  <button type="button" data-bs-target="#productSlider" data-bs-slide-to="3" aria-label="سماعة"></button>
+     <button type="button" data-bs-target="#productSlider" data-bs-slide-to="4" aria-label="فلاشة"></button>
+        </div>
+        <div class="carousel-inner rounded shadow">
+            <div class="carousel-item active">
+         <img src="images/شاحن.jpg" class="d-block w-100" alt="شاحن">
+        <div class="carousel-caption d-none d-md-block">
+                    <h5>شاحن أصلي</h5>
+  </div>
+            </div>
+            <div class="carousel-item">
+            <img src="images/اطار.jpg" class="d-block w-100" alt="إطار">
+            <div class="carousel-caption d-none d-md-block">
+            <h5>إطار حماية</h5>
+      </div>
+  </div>
+            <div class="carousel-item">
+                <img src="images/لابتب.jpg" class="d-block w-100" alt="لابتوب">
+      <div class="carousel-caption d-none d-md-block">
+                    <h5>لابتوب حديث</h5>
+                </div>
+     </div>
+  <div class="carousel-item">
+                <img src="images/سماعه لاسلكي 1.jpg" class="d-block w-100" alt="سماعة">
+         <div class="carousel-caption d-none d-md-block">
+         <h5>سماعة لاسلكية</h5>
+    </div>
+     </div>
+    <div class="carousel-item">
+         <img src="images/فلاشة.jpg" class="d-block w-100" alt="فلاشة">
+         <div class="carousel-caption d-none d-md-block">
+         <h5>فلاشة تخزين</h5>
+        </div>
+            </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#productSlider" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon"></span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#productSlider" data-bs-slide="next">
+            <span class="carousel-control-next-icon"></span>
+ </button>
+    </div>
+        <section class="mb-5">
+            <h2 class="text-success">مرحبا بكم في متجر الإلكترونيات</h2>
+     <p>نوفر لكم أحدث الأجهزة الإلكترونية بأفضل الأسعار وخدمة عملاء مميزة.</p>
+        </section>
+        <section class="mb-5 d-grid custom-grid">
+            <aside class="bg-light p-3 rounded shadow">
+        <h3 class="text-secondary">أخبار الإلكترونيات</h3>
+          <ul>
+             <li>عروض جديدة كل أسبوع</li>
+               <li>ضمان على جميع المنتجات</li>
+               <li>خدمة التوصيل متاحة</li>
+                </ul>
+            </aside>
+            <div>
+  <h3 class="text-secondary">جدول المنتجات</h3>
+                <table class="table table-bordered">
+ <thead>
+             <tr>
+  <th>المنتج</th>
+  <th>السعر</th>
+<th>الضمان</th>
+            </tr>
+       </thead>
+         <tbody>
+              <tr><td>هاتف ذكي</td><td>1200 ريال</td><td>سنة</td></tr>
+          <tr><td>لابتوب</td><td>3500 ريال</td><td>سنتين</td></tr>
+                 <tr><td>سماعات لاسلكية</td><td>350 ريال</td><td>6 أشهر</td></tr>
+        </tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+    <footer class="bg-dark text-white text-center p-3 mt-5">
+        <div class="container">
+   <span>جميع الحقوق محفوظة &copy; 2025 متجر الإلكترونيات</span>
+        </div>
+    </footer>
+    <script src="libs/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

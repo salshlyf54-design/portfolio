@@ -1,0 +1,132 @@
+/* تصغير ارتفاع سلايدر الصور في الصفحة الرئيسية */
+#productSlider .carousel-inner {
+    height: 640px;
+    max-height: 90vw;
+}
+#productSlider .carousel-item img {
+    height: 100%;
+    max-height: 640px;
+    object-fit: cover;
+}
+/* جعل صفحة تسجيل الدخول تملأ الشاشة عمودياً */
+.login-section {
+    max-width: 400px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    min-height: 80vh;
+}
+/* تصغير حجم خريطة الموقع في صفحة التواصل */
+.map-embed-container {
+    width: 100%;
+    max-width: 400px;
+    margin: 0 auto;
+}
+.map-iframe {
+    width: 100%;
+    height: 220px;
+    border: 0;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px #0001;
+}
+
+ /* تصميم عصري وأنيق لموقع محل الإلكترونيات */
+body {
+    font-family: 'Cairo', Arial, sans-serif;
+    background: linear-gradient(120deg, #e0f2f1 0%, #f7fafd 100%);
+    margin: 0;
+    direction: rtl;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+header {
+    background: linear-gradient(90deg, #388e3c 60%, #e0f2f1 100%);
+    color: #fff;
+    box-shadow: 0 4px 16px rgba(0,0,0,0.10);
+    border-radius: 0 0 30px 30px;
+}
+header h1 {
+    font-size: 2.5rem;
+    margin: 0 0 10px 0;
+    letter-spacing: 2px;
+    text-shadow: 2px 2px 8px #222;
+}
+/* مستخدم في link */
+nav .nav-link:hover {
+    background: #2e7031;
+}
+/* مستخدم في link */
+nav .nav-link.active {
+    background: #1b5e20;
+    color: #fff !important;
+    box-shadow: 0 0 8px #388e3c;
+    position: relative;
+}
+/* مستخدم في link */
+nav .nav-link.active::after {
+    content: "";
+    display: block;
+    width: 60%;
+    height: 4px;
+    background: linear-gradient(90deg, #ffc107 60%, #388e3c 100%);
+    border-radius: 2px;
+    margin: 8px auto 0 auto;
+}
+
+main {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 24px;
+    background: #fff;
+    border-radius: 16px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.07);
+}
+h2 {
+    color: #388e3c;
+    margin-bottom: 14px;
+    font-size: 2rem;
+}
+p, li {
+    font-size: 1.1rem;
+    color: #222;
+}
+.table th {
+    background: #388e3c;
+    color: #fff;
+}
+.table td {
+    background: #e0f2f1;
+}
+.list-group-item {
+    background: #e0f2f1;
+    border: none;
+    font-weight: bold;
+    font-size: 1.1rem;
+}
+.img-fluid {
+    border-radius: 14px;
+    box-shadow: 0 2px 8px rgba(56,142,60,0.12);
+    border: 3px solid #388e3c;
+}
+footer {
+    background: linear-gradient(90deg, #388e3c 60%, #e0f2f1 100%);
+    color: #fff;
+    border-radius: 18px 18px 0 0;
+    margin-top: auto;
+    font-size: 1rem;
+    box-shadow: 0 -2px 8px rgba(0,0,0,0.07);
+}
+@media (max-width: 768px) {
+    main {
+        padding: 8px;
+    }
+    h2 {
+        font-size: 1.3rem;
+    }
+    .img-fluid {
+        max-width: 100%;
+        border-radius: 8px;
+    }
+}
